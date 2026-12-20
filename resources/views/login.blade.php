@@ -1,10 +1,11 @@
-ï»¿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta charset="utf-8">
 <meta name="description" content="Masuk ke akun NutriTumbuh">
 <title>Masuk | NutriTumbuh</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/favicon.png') }}">
     @vite(['resources/css/globals.css', 'resources/css/styleguide.css', 'resources/css/login.css'])
     @vite(['resources/js/api.js'])
 </head>
@@ -63,7 +64,7 @@
 <div class="container-4">
 <input
                   class="div-2"
-                  placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢"
+                  placeholder="••••••••"
                   type="password"
                   id="password"
                   name="password"

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Panduan penggunaan NutriTumbuh untuk orang tua, wali, dan kader Posyandu: cara mencatat data anak, memantau pertumbuhan, mencatat makanan, melihat analisis gizi, dan memilih rekomendasi menu.">
   <title>Panduan Penggunaan - NutriTumbuh</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/favicon.png') }}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

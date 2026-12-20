@@ -1,9 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Detail Resep - NutriTumbuh</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/favicon.png') }}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +17,7 @@
   <!-- TOP BAR -->
   <div class="top-bar" data-nav-drawer data-nav-source=".nav-links-ortu">
     <a href="/input-ortu" class="btn-back-top">
-      <span class="back-icon">←</span> Kembali ke Menu Utama
+      <span class="back-icon">?</span> Kembali ke Menu Utama
     </a>
     <div class="ai-badge-top">
       <span class="ai-icon-top"><x-icon name="sparkle" /></span> REKOMENDASI AI
@@ -42,7 +43,7 @@
             <div class="info-box-icon calorie-icon"><x-icon name="fire" /></div>
             <div class="info-box-content">
               <span class="info-box-label">Kalori</span>
-              <span class="info-box-value" id="resep-kalori">±320 kkal</span>
+              <span class="info-box-value" id="resep-kalori">�320 kkal</span>
             </div>
           </div>
           <div class="info-box">

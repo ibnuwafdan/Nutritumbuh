@@ -1,10 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Formulir pendaftaran akun NutriTumbuh">
   <title>Daftar Akun NutriTumbuh</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/favicon.png') }}">
     @vite(['resources/css/globals.css', 'resources/css/styleguide.css', 'resources/css/daftar.css'])
 </head>
 <body>
@@ -158,7 +159,7 @@
             return;
           }
 
-          // Aturan kekuatan password — SAMA dengan backend (RegisterRequest):
+          // Aturan kekuatan password � SAMA dengan backend (RegisterRequest):
           // minimal 8 karakter dengan kombinasi huruf dan angka.
           const passwordError = document.getElementById("password-error");
           const passwordValid = /^(?=.*[A-Za-z])(?=.*\d).{8,}$/.test(passwordInput.value);

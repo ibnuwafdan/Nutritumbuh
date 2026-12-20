@@ -1,9 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dashboard Orang Tua - NutriTumbuh</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/favicon.png') }}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -293,12 +294,12 @@
                 <p class="modal-question">Bagaimana kondisi <strong id="modal-child-name">Si Kecil</strong> hari ini?</p>
                 <div class="kondisi-options">
                     <button type="button" class="btn-kondisi btn-sehat" id="btn-kondisi-sehat">
-                        <span class="kondisi-icon">😊</span>
+                        <span class="kondisi-icon">??</span>
                         <span class="kondisi-title">Anak Tidak Sedang Sakit</span>
                         <span class="kondisi-desc">Asupan gizi akan dicatat dan dianalisis secara normal.</span>
                     </button>
                     <button type="button" class="btn-kondisi btn-sakit" id="btn-kondisi-sakit">
-                        <span class="kondisi-icon">🤒</span>
+                        <span class="kondisi-icon">??</span>
                         <span class="kondisi-title">Anak Sedang Sakit</span>
                         <span class="kondisi-desc">Data konsumsi tetap disimpan namun dikecualikan dari analisis gizi.</span>
                     </button>

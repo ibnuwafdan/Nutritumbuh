@@ -1,10 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta charset="utf-8">
 <meta name="description" content="Kebijakan privasi dan syarat ketentuan penggunaan Sistem Monitoring dan Rekomendasi Gizi Anak">
 <title>Kebijakan Privasi &amp; Syarat Ketentuan Penggunaan</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/favicon.png') }}">
     @vite(['resources/css/globals.css', 'resources/css/styleguide.css', 'resources/css/kebijakan.css'])
 </head>
 <body>

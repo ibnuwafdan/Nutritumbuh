@@ -1,10 +1,11 @@
-ï»¿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="NutriTumbuh â€” platform pemantauan gizi dan tumbuh kembang balita untuk mencegah stunting, dari posyandu untuk keluarga Indonesia.">
-  <title>NutriTumbuh â€” Monitoring Gizi Anak</title>
+  <meta name="description" content="NutriTumbuh — platform pemantauan gizi dan tumbuh kembang balita untuk mencegah stunting, dari posyandu untuk keluarga Indonesia.">
+  <title>NutriTumbuh — Monitoring Gizi Anak</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/favicon.png') }}">
   @vite(['resources/css/globals.css', 'resources/css/styleguide.css', 'resources/css/landing.css'])
 </head>
 <body class="landing">
@@ -58,7 +59,7 @@
                 <span class="metric-icon"><x-icon name="ruler" /></span>
                 Status pertumbuhan
               </span>
-              <span class="metric-value">Z-score<small>BB/U Â· TB/U Â· BB/TB</small></span>
+              <span class="metric-value">Z-score<small>BB/U · TB/U · BB/TB</small></span>
             </div>
             <div class="metric">
               <span class="metric-label">
@@ -128,7 +129,7 @@
           <article class="feature">
             <span class="feature-icon"><x-icon name="scale" /></span>
             <h3>Kalkulasi Gizi Akurat</h3>
-            <p>Perhitungan Z-score dan AKG dilakukan konsisten oleh layanan terpusat, dengan koreksi posisi ukur dan rentang usia balita 0â€“60 bulan.</p>
+            <p>Perhitungan Z-score dan AKG dilakukan konsisten oleh layanan terpusat, dengan koreksi posisi ukur dan rentang usia balita 0–60 bulan.</p>
           </article>
           <article class="feature">
             <span class="feature-icon"><x-icon name="warn" /></span>

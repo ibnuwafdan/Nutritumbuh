@@ -5,6 +5,7 @@
 <meta charset="utf-8">
 <meta name="description" content="Minta tautan reset kata sandi NutriTumbuh">
 <title>Lupa Kata Sandi | NutriTumbuh</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/favicon.png') }}">
     @vite(['resources/css/globals.css', 'resources/css/styleguide.css', 'resources/css/login.css'])
     @vite(['resources/js/api.js'])
 </head>
